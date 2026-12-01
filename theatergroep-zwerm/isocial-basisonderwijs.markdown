@@ -16,7 +16,7 @@ filmpje-embed-code: <iframe width="560" height="315" src="https://www.youtube.co
   title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write;
   encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 assets:
-- path: "/uploads/iSocialBO.jpg"
+- path: "/uploads/DSC07598-2-2.jpg"
   name: iSocialBO
 author: info@opde1sterij.nl
 sectie: po
