@@ -5,7 +5,7 @@ position: 3
 korte-beschrijving: De voorstelling volgt drie leerlingen in groep 8 die worden geconfronteerd
   met nepnieuws, misleidende informatie, kunstmatige intelligentie en de impact ervan.
 assets:
-- path: "/uploads/DSC07354-2-2.jpg"
+- path: "/uploads/22.png"
 kenmerken: 'Vanaf: januari 2025; Soort project: voorstelling in de klas; Doelgroep:
   groep 6 t/m 8 ook speciaal onderwijs; Tijdsduur: 1,5 uur (45 min voorstelling en
   45 min nabespreking); Aangeboden in: heel Nederland; Aantal deelnemers: max. 64
